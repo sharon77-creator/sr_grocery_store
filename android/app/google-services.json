@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "622550667996",
+    "project_id": "sr-grocery-store-e65bb",
+    "storage_bucket": "sr-grocery-store-e65bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622550667996:android:87d43faff5ff527adc9a19",
+        "android_client_info": {
+          "package_name": "com.example.sr_grocery_store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "622550667996-gpe694vs5obna2t59e76j97dfet3m1m4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRRJaXcGrYIYlkyCb88wM8ax1DO7HdjXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "622550667996-gpe694vs5obna2t59e76j97dfet3m1m4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
